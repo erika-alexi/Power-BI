@@ -1,131 +1,136 @@
 # <img src="images/powerbi-logo.png" width="30"> Power BI | Data Analysis & Visualization
 
-![Power BI](https://img.shields.io/badge/Power%20BI-Data%20Visualization-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![Microsoft Power BI](https://img.shields.io/badge/Microsoft%20Power%20BI-F2C811?style=flat-square\&logo=powerbi\&logoColor=black)
 ![Power Query](https://img.shields.io/badge/Power%20Query-Data%20Transformation-742774?style=flat-square)
 ![DAX](https://img.shields.io/badge/DAX-Calculations-5B5EA6?style=flat-square)
 ![Data Modeling](https://img.shields.io/badge/Data%20Modeling-Relationships-4682B4?style=flat-square)
 
-> A personal Power BI upskilling repository documenting my hands-on practice with data transformation, modeling, DAX, and interactive data visualization.
+> A Power BI data analysis and visualization portfolio demonstrating data transformation, data modeling, DAX calculations, interactive reporting, and dashboard development.
 
 ---
 
-## About This Repository
+## Overview
 
-I created this repository to document my progress while learning and strengthening my Power BI skills through hands-on tutorials and practice exercises.
+This repository contains a collection of Power BI projects covering data preparation, transformation, modeling, calculations, visualization, and report development.
 
-Rather than keeping each exercise as a separate file on my computer, I organized the work here as a personal learning record. The exercises allowed me to practice individual Power BI features before applying them together in a final project.
+The work includes focused exercises using the **Apocalypse Food Prep** dataset, followed by a consolidated project using a **Data Professional Survey** dataset.
 
-The repository reflects my learning process—from following guided exercises to independently working with a complete dataset.
+Together, these projects demonstrate the application of Power BI features across the data analysis and reporting workflow.
 
 ---
 
-## What I Practiced
+## Technical Areas
 
 ### Data Preparation
 
-- Power Query Editor
-- Data cleaning and transformation
-- Data types and table preparation
-- Bins and lists
+* Power Query Editor
+* Data cleaning and transformation
+* Data type management
+* Bins and lists
+* Data preparation for reporting
 
 ### Data Modeling
 
-- Table relationships
-- Connecting related datasets
-- Building a usable data model
+* Table relationships
+* Relational data structures
+* Connecting related datasets
+* Building data models for reporting
 
 ### DAX
 
-- Creating calculated measures
-- Applying DAX expressions for analysis
-- Using calculations within reports
+* Calculated measures
+* DAX expressions
+* Analytical calculations
+* Measure-based reporting
 
 ### Report Development
 
-- Data visualizations
-- Conditional formatting
-- Drill-down functionality
-- Interactive report elements
-- Dashboard layout and presentation
+* Data visualizations
+* Conditional formatting
+* Drill-down functionality
+* Interactive report elements
+* Dashboard layout and presentation
 
 ---
 
-## Learning Projects
+## Project Components
 
-Most of the practice exercises use the **Apocalypse Food Prep** dataset and were completed while following Power BI tutorials.
+The repository contains a series of Power BI files demonstrating specific reporting and analytical techniques.
 
-| Exercise | Focus |
-|---|---|
-| Bins & Lists | Grouping and categorizing data |
-| Conditional Formatting | Highlighting values and patterns |
-| DAX | Measures and calculations |
-| Drill Down | Exploring different levels of detail |
-| Power Query Editor | Data transformation and preparation |
-| Relationships | Connecting tables within the data model |
-| Visualizations | Building and formatting Power BI visuals |
+| Project                | Focus                                    |
+| ---------------------- | ---------------------------------------- |
+| Bins & Lists           | Grouping and categorizing data           |
+| Conditional Formatting | Highlighting values and patterns         |
+| DAX                    | Measures and calculations                |
+| Drill Down             | Exploring different levels of detail     |
+| Power Query Editor     | Data transformation and preparation      |
+| Relationships          | Connecting tables within the data model  |
+| Visualizations         | Building and formatting Power BI visuals |
 
-Each exercise includes the corresponding `.pbix` file and, where applicable, its Excel source file.
+The projects using the **Apocalypse Food Prep** dataset demonstrate individual Power BI capabilities and their application to structured datasets.
 
 ---
 
 ## Final Project
 
-After working through the individual exercises, I applied the concepts to a **Data Professional Survey** dataset for a final Power BI project.
+The final project applies the concepts demonstrated throughout the repository to a **Data Professional Survey** dataset.
 
 The dataset contains **631 respondents and 28 fields**, covering areas such as:
 
-- Job role and career background
-- Salary range
-- Industry
-- Programming language
-- Job satisfaction
-- Work/life balance
-- Career mobility
-- Learning opportunities
-- Education
-- Age
-- Gender
-- Country
+* Job role and career background
+* Salary range
+* Industry
+* Programming language
+* Job satisfaction
+* Work/life balance
+* Career mobility
+* Learning opportunities
+* Education
+* Age
+* Gender
+* Country
 
-The final project brings together the Power BI concepts practiced throughout the tutorials into a consolidated interactive report.
+The report combines data preparation, modeling, calculations, and visualization into an interactive Power BI report.
 
 ### Final Project Preview
-
-The final project brought together the Power BI concepts practiced throughout the learning exercises into an interactive report.
 
 ![Power BI Final Project](images/final_project_dashboard.png)
 
 ---
 
-## My Learning Progression
+## Project Development
 
 ```text
-Following Tutorials
+Data Preparation
         ↓
-Understanding Individual Features
+Power Query Transformation
         ↓
-Practicing with Sample Data
+Data Modeling & Relationships
         ↓
-Combining Power BI Concepts
+DAX Calculations
         ↓
-Applying Them to a Final Project
+Data Visualization
+        ↓
+Interactive Reporting
+        ↓
+Dashboard
 ```
 
-This progression helped me move beyond simply learning where Power BI features are located and toward understanding how they work together in an actual analysis workflow.
+This workflow demonstrates how Power BI features can be combined to transform structured datasets into analytical reports and interactive dashboards.
 
 ---
 
-## Tools & Concepts
+## Tools & Technologies
 
-| Area | Skills / Tools |
-|---|---|
-| BI Platform | Microsoft Power BI |
-| Data Transformation | Power Query |
-| Calculations | DAX |
-| Data Modeling | Relationships |
-| Visualization | Power BI Visuals |
-| Reporting | Interactive Dashboards |
-| Source Data | Microsoft Excel |
+| Area                | Tools / Technologies   |
+| ------------------- | ---------------------- |
+| BI Platform         | Microsoft Power BI     |
+| Data Transformation | Power Query            |
+| Calculations        | DAX                    |
+| Data Modeling       | Relationships          |
+| Visualization       | Power BI Visuals       |
+| Reporting           | Interactive Dashboards |
+| Source Data         | Microsoft Excel        |
 
 ---
 
@@ -135,6 +140,7 @@ This progression helped me move beyond simply learning where Power BI features a
 Power-BI/
 │
 ├── 📁 images/
+│   ├── powerbi-logo.png
 │   └── final_project_dashboard.png
 │
 ├── 📄 Apocalypse Food Prep.pbix
@@ -167,28 +173,34 @@ Power-BI/
 
 ---
 
-## What I Learned
+## Technical Experience
 
-Working through these exercises gave me a better understanding of how the different parts of Power BI connect.
+Through these projects, I developed hands-on experience with the core components of Power BI reporting and data analysis.
 
-I learned that effective reporting is not only about choosing visuals. The underlying data needs to be properly prepared, relationships need to be established, and calculations need to be structured before the final report can communicate information effectively.
+Key areas include:
 
-The final project gave me an opportunity to bring these concepts together and practice building a report with less reliance on step-by-step instructions.
+* Data cleaning and transformation using Power Query
+* Building relationships between related tables
+* Creating calculated measures using DAX
+* Applying conditional formatting and drill-down functionality
+* Designing interactive visualizations
+* Structuring dashboards for clear data presentation
+* Combining multiple Power BI features into a complete analytical report
 
 ---
 
 ## Next Steps
 
-As I continue improving my Power BI skills, I plan to explore:
+Further development of these projects can include:
 
-- More advanced DAX
-- Star-schema data modeling
-- More complex Power Query transformations
-- Advanced dashboard interactivity
-- Time-intelligence analysis
-- KPI and business-focused reporting
-- Power BI Service and report publishing
+* Advanced DAX calculations
+* Star-schema data modeling
+* More complex Power Query transformations
+* Advanced dashboard interactivity
+* Time-intelligence analysis
+* KPI and business-focused reporting
+* Power BI Service and report publishing
 
 ---
 
-*This repository is a personal learning record created to document my progress in Power BI and data analytics.*
+*Thank you for taking the time to review this work.*
